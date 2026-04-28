@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Cache files generated at runtime
+nifty50_cache.csv
+options_cache.json
+*.log
+
+# Exports
+*.xlsx
+*.csv
+!requirements.txt
+
+# OS
+Thumbs.db
